@@ -1,4 +1,4 @@
-```
+```lua
 node.restart()
 print(node.info())
 wifi.setmode(wifi.STATION) -- wait 2s
